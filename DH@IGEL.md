@@ -10,7 +10,7 @@ While the digital scholarship symposium at the Chicago IGEL conference 2016 focu
 
 ## Participants
 
-* Symposium Chair J. Berenike Herrmann
+* Symposium Chair: J. Berenike Herrmann, DHLab Basel University.
 * Peter Boot, Huygens Institute for the History of the Netherlands (Huygens ING).
 * Sissel Furuseth, University of Oslo, Department of Linguistics and Scandinavian Studies.
 * Arthur Jacobs, Department of Experimental and Neurocognitive Psychology, Freie Universität Berlin.
