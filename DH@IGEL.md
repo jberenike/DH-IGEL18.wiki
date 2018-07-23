@@ -1,6 +1,8 @@
 # Symposium “Digital Humanities @IGEL2018”
 
-Symposium at [Biannual Conference of the International Society for the Empirical Study of Literature and Media](http://igel2018.no/) (IGEL) at Stavanger, Norway, July 28, 2018.
+Symposium “Digital Humanities @IGEL2018” at [Biannual Conference of the International Society for the Empirical Study of Literature and Media](http://igel2018.no/) (IGEL) at Stavanger, Norway, July 28, 2018.
+
+![Stavanger](https://upload.wikimedia.org/wikipedia/commons/4/4a/Prekestolen,_near_Stavanger_-_panoramio.jpg)
 
 9-11 AM: HAFRSFJOR
 
