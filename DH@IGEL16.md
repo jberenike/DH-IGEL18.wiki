@@ -52,8 +52,7 @@ This paper attempts to quantitatively and computationally model racial discourse
 ### General Discussion
 What is the potential and spectrum of a new generation of digital literary analyses? 
 
-How do apply them in studies of textual characteristics, including literary history, but also to the dimensions of reader, author – and society?
-
+How do we apply computational methods in studies of textual characteristics, including literary history, but also to the dimensions of reader, author – and society?
 
 ### References
 <br>Biber, D. (2011). Corpus linguistics and the study of literature: Back to the future? Scientific Study of Literature, 1(1), 15–23. http://doi.org/10.1075/ssol.1.1.02bib
