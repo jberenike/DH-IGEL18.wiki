@@ -1,6 +1,6 @@
 # "The Power of Digital Text Analysis #IGEL2016"
 
-In July 2016, together with Francesca Frontini, I organized the Symposium "The Power of Digital Text Analysis #IGEL2016" <a href="https://sites.google.com/site/igelchicago2016/program" target="_blank"> at the Biannual Conference of the International Society for the Empirical Study of Literature and Media (IGEL)</a> at Chicago.
+In July 2016, Berenike Herrmann and Francesca Frontini organized the Symposium "The Power of Digital Text Analysis #IGEL2016" <a href="https://sites.google.com/site/igelchicago2016/program" target="_blank"> at the Biannual Conference of the International Society for the Empirical Study of Literature and Media (IGEL)</a> at Chicago.
 
 
 ## Summary
